@@ -3,7 +3,7 @@ import os
 import random
 import matplotlib.pyplot as plt
 
-from PIL import Image, ImageOps, ImageEnhance
+from PIL import Image, ImageOps, ImageEnhance, ImageFilter
 
 # 1. Find the project folder
 project_path = os.path.dirname(
@@ -42,6 +42,14 @@ rotated = original.rotate(
 bright = ImageEnhance.Brightness(original).enhance(1.3)
 dark = ImageEnhance.Brightness(original).enhance(0.7)
 
+blurred = original.filter(
+    ImageFilter.GaussianBlur(radius = 2)
+)
+print("Original size:", original.size)
+print("Blurred size:", blurred.size)
+
+blurred.show()
+
 # 6. Store all five images
 images = [original, flipped, rotated, bright, dark]
 
@@ -50,11 +58,12 @@ titles = [
     "Horizontal Flip",
     "Rotation: 10 degrees",
     "Brighter",
-    "Darker"
+    "Darker",
+    "Gaussian Blur"
 ]
 
 # 7. Display all five images
-fig, axes = plt.subplots(1, 5, figsize=(18, 5))
+fig, axes = plt.subplots(1, 6, figsize=(21, 5))
 
 for ax, image, title in zip(axes, images, titles):
     ax.imshow(image)

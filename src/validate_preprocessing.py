@@ -44,17 +44,17 @@ for animal in expected_classes:
                 img.load()
                 image_count += 1
 
-            if image_count <= 3:
-                print(
-                f"{animal} sample: {file_name} "
-                f"-> size={img.size}, mode={img.mode}"
-                 )
+                if image_count <= 3:
+                    print(
+                    f"{animal} sample: {file_name} "
+                    f"-> size={img.size}, mode={img.mode}"
+                     )
 
-            if img.size != (224, 224):
-                 wrong_size_count += 1
+                if img.size != (224, 224):
+                    wrong_size_count += 1
 
-            if img.mode != "RGB":
-                 wrong_mode_count += 1
+                if img.mode != "RGB":
+                    wrong_mode_count += 1
 
         except Exception as error:
             print("Unreadable: ",file_path,error)

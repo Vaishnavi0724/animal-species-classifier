@@ -115,6 +115,5 @@ print("_____Datset splitting completed_____")
 print("Total training images: ", total_train)
 print("Total testing images: ",total_test)
 print("Output Folder: ",split_path)
-        
 
 

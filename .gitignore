@@ -2,28 +2,41 @@
 # Dataset images
 dataset/
 
-# Python cache files
+# Python cache
 __pycache__/
 *.py[cod]
 
 # Virtual environments
 .venv/
 venv/
+env/
 
-# Secrets and environment variables
+# Model checkpoints
+*.pth
+*.pt
+*.ckpt
+
+# Secrets
 .env
 .env.*
 
-# VS Code settings
+# VS Code
 .vscode/
 
 # Operating system files
 .DS_Store
 Thumbs.db
 
-# Jupyter Notebook checkpoints
+# Jupyter checkpoints
 .ipynb_checkpoints/
 
-# Test and coverage output
+# Test and coverage
 .coverage
 htmlcov/
+
+# Temporary files
+*.log
+
+version1/experiments/**/*.jpg
+version1/experiments/**/*.png
+version1/experiments/**/*.webp

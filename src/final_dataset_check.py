@@ -1,4 +1,3 @@
-
 import os
 from PIL import Image
 
@@ -19,6 +18,8 @@ dataset_paths = {
         project_path, "dataset", "processed_validation_224"
     ),
 }
+
+EXPECTED_TOTAL_IMAGES = 14963
 
 # 3. Define the expected animal classes
 expected_classes = [
@@ -67,7 +68,7 @@ for dataset_name, dataset_path in dataset_paths.items():
 
         class_count = 0
 
-        for file_name in os.listdir(animal_path):
+        for file_name in sorted(os.listdir(animal_path)):
 
             if not file_name.lower().endswith(
                 allowed_extensions
@@ -136,39 +137,4 @@ if (
 else:
     print("RESULT: REVIEW REQUIRED")
 
-
-# Diagnostic: inspect validation image dimensions
-validation_path = dataset_paths["validation"]
-
-print("\n===== VALIDATION DIMENSION DIAGNOSTIC =====")
-
-shown = 0
-
-for animal in expected_classes:
-    animal_path = os.path.join(validation_path, animal)
-
-    if not os.path.isdir(animal_path):
-        continue
-
-    for file_name in os.listdir(animal_path):
-        if not file_name.lower().endswith(allowed_extensions):
-            continue
-
-        image_path = os.path.join(animal_path, file_name)
-
-        try:
-            with Image.open(image_path) as image:
-                print(
-                    f"{animal}/{file_name}: {image.size}"
-                )
-                shown += 1
-
-        except Exception as error:
-            print("Could not inspect:", image_path, error)
-
-        if shown == 10:
-            break
-
-    if shown == 10:
-        break
 

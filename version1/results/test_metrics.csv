@@ -1,0 +1,6 @@
+Metrics,Values
+Test Loss,0.7156599035842903
+Test Accuracy (%),71.47800296589224
+Total Images,2023
+Correct Predictions,1446
+Incorrect Predictions,577

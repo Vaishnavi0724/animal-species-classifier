@@ -1,0 +1,21 @@
+Actual Class,Predicted Class,Frequency
+elephant,lion,110
+dog,cat,49
+cat,dog,34
+lion,elephant,34
+elephant,horse,33
+horse,dog,28
+horse,lion,22
+horse,elephant,21
+lion,horse,7
+elephant,dog,6
+lion,dog,5
+horse,cat,4
+dog,lion,3
+cat,horse,2
+cat,lion,2
+dog,horse,1
+cat,elephant,0
+dog,elephant,0
+elephant,cat,0
+lion,cat,0

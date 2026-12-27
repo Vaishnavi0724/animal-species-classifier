@@ -1,0 +1,6 @@
+Animal,Total Images,Correct Predictions,Incorrect Predictions,Error Rate (%)
+cat,300,262,38,12.67
+dog,300,247,53,17.67
+elephant,299,150,149,49.83
+horse,300,225,75,25.0
+lion,298,252,46,15.44

@@ -1,0 +1,19 @@
+Image Index,Image Name,Image Path,Actual Class,Predicted Class,Confidence (%),Actual Class Probability (%),Confidence Gap (pp),Prediction Status
+736,elephant222.jpg,c:\Users\Vaishnavi Priya\OneDrive\animal_species\version1\dataset\processed_validation_224\elephant\elephant222.jpg,elephant,lion,99.8428,0.1126,99.7302,Incorrect
+536,dog41.jpg,c:\Users\Vaishnavi Priya\OneDrive\animal_species\version1\dataset\processed_validation_224\dog\dog41.jpg,dog,cat,97.7086,2.1972,95.5114,Incorrect
+334,dog13.jpg,c:\Users\Vaishnavi Priya\OneDrive\animal_species\version1\dataset\processed_validation_224\dog\dog13.jpg,dog,cat,97.705,2.2902,95.4148,Incorrect
+884,elephant86.jpg,c:\Users\Vaishnavi Priya\OneDrive\animal_species\version1\dataset\processed_validation_224\elephant\elephant86.jpg,elephant,lion,97.3198,2.0203,95.2995,Incorrect
+525,dog31.jpg,c:\Users\Vaishnavi Priya\OneDrive\animal_species\version1\dataset\processed_validation_224\dog\dog31.jpg,dog,cat,96.592,3.396,93.196,Incorrect
+207,cat286.jpg,c:\Users\Vaishnavi Priya\OneDrive\animal_species\version1\dataset\processed_validation_224\cat\cat286.jpg,cat,dog,95.267,3.3184,91.9486,Incorrect
+644,elephant139.jpg,c:\Users\Vaishnavi Priya\OneDrive\animal_species\version1\dataset\processed_validation_224\elephant\elephant139.jpg,elephant,lion,95.2625,4.1525,91.11,Incorrect
+505,dog284.jpg,c:\Users\Vaishnavi Priya\OneDrive\animal_species\version1\dataset\processed_validation_224\dog\dog284.jpg,dog,cat,95.2293,4.7222,90.5071,Incorrect
+683,elephant174.jpg,c:\Users\Vaishnavi Priya\OneDrive\animal_species\version1\dataset\processed_validation_224\elephant\elephant174.jpg,elephant,lion,93.8541,4.2598,89.5943,Incorrect
+69,cat161.jpg,c:\Users\Vaishnavi Priya\OneDrive\animal_species\version1\dataset\processed_validation_224\cat\cat161.jpg,cat,dog,93.6804,6.0921,87.5883,Incorrect
+768,elephant251.jpg,c:\Users\Vaishnavi Priya\OneDrive\animal_species\version1\dataset\processed_validation_224\elephant\elephant251.jpg,elephant,lion,93.1752,4.3015,88.8737,Incorrect
+164,cat247.jpg,c:\Users\Vaishnavi Priya\OneDrive\animal_species\version1\dataset\processed_validation_224\cat\cat247.jpg,cat,horse,92.605,0.0553,92.5497,Incorrect
+707,elephant196.jpg,c:\Users\Vaishnavi Priya\OneDrive\animal_species\version1\dataset\processed_validation_224\elephant\elephant196.jpg,elephant,lion,91.6425,4.4848,87.1578,Incorrect
+459,dog242.jpg,c:\Users\Vaishnavi Priya\OneDrive\animal_species\version1\dataset\processed_validation_224\dog\dog242.jpg,dog,cat,91.5006,8.4508,83.0499,Incorrect
+704,elephant193.jpg,c:\Users\Vaishnavi Priya\OneDrive\animal_species\version1\dataset\processed_validation_224\elephant\elephant193.jpg,elephant,lion,90.5393,8.0637,82.4756,Incorrect
+150,cat234.jpg,c:\Users\Vaishnavi Priya\OneDrive\animal_species\version1\dataset\processed_validation_224\cat\cat234.jpg,cat,dog,90.4733,8.7479,81.7254,Incorrect
+822,elephant30.jpg,c:\Users\Vaishnavi Priya\OneDrive\animal_species\version1\dataset\processed_validation_224\elephant\elephant30.jpg,elephant,lion,90.1188,6.5333,83.5855,Incorrect
+561,dog64.jpg,c:\Users\Vaishnavi Priya\OneDrive\animal_species\version1\dataset\processed_validation_224\dog\dog64.jpg,dog,cat,90.0354,9.8768,80.1586,Incorrect

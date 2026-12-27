@@ -1,0 +1,9 @@
+Image Index,Image Name,Image Path,Actual Class,Predicted Class,Confidence (%),Actual Class Probability (%),Confidence Gap (pp),Prediction Status,Lower Bound,Upper Bound
+736,elephant222.jpg,c:\Users\Vaishnavi Priya\OneDrive\animal_species\version1\dataset\processed_validation_224\elephant\elephant222.jpg,elephant,lion,99.8428,0.1126,99.7302,Incorrect,20.30089999999999,97.0121
+884,elephant86.jpg,c:\Users\Vaishnavi Priya\OneDrive\animal_species\version1\dataset\processed_validation_224\elephant\elephant86.jpg,elephant,lion,97.3198,2.0203,95.2995,Incorrect,20.30089999999999,97.0121
+1006,horse196.jpg,c:\Users\Vaishnavi Priya\OneDrive\animal_species\version1\dataset\processed_validation_224\horse\horse196.jpg,horse,dog,85.1112,7.0178,78.0933,Incorrect,14.01025000000001,84.58744999999999
+1268,lion161.jpg,c:\Users\Vaishnavi Priya\OneDrive\animal_species\version1\dataset\processed_validation_224\lion\lion161.jpg,lion,dog,88.9124,5.4892,83.4231,Incorrect,28.1567,73.9117
+1349,lion234.jpg,c:\Users\Vaishnavi Priya\OneDrive\animal_species\version1\dataset\processed_validation_224\lion\lion234.jpg,lion,horse,76.6713,3.4424,73.2289,Incorrect,28.1567,73.9117
+1364,lion248.jpg,c:\Users\Vaishnavi Priya\OneDrive\animal_species\version1\dataset\processed_validation_224\lion\lion248.jpg,lion,elephant,84.1245,11.7014,72.423,Incorrect,28.1567,73.9117
+1367,lion250.jpg,c:\Users\Vaishnavi Priya\OneDrive\animal_species\version1\dataset\processed_validation_224\lion\lion250.jpg,lion,horse,85.0102,1.7391,83.271,Incorrect,28.1567,73.9117
+1467,lion72.jpg,c:\Users\Vaishnavi Priya\OneDrive\animal_species\version1\dataset\processed_validation_224\lion\lion72.jpg,lion,elephant,83.7324,12.6387,71.0937,Incorrect,28.1567,73.9117

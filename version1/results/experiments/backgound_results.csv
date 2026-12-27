@@ -1,0 +1,481 @@
+Image Name,Condition,Actual Class,Predicted Class,Confidence,Elephant Probability,Lion Probability,Correct Prediction,Lion Prediction
+elephant100.jpg,Original,elephant,elephant,52.90856957435608,52.90856957435608,7.95162171125412,True,False
+elephant100.jpg,Background Removed,elephant,elephant,59.52107310295105,59.52107310295105,16.307911276817322,True,False
+elephant100.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,55.10772466659546,33.02226662635803,11.676859855651855,False,False
+elephant100.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,60.05157232284546,23.204118013381958,3.7418056279420853,False,False
+elephant100.jpg,Background Only,No visible elephant,horse,63.926905393600464,30.310100317001343,4.811026528477669,,False
+elephant103.jpg,Original,elephant,elephant,56.348347663879395,56.348347663879395,36.324530839920044,True,False
+elephant103.jpg,Background Removed,elephant,elephant,58.274608850479126,58.274608850479126,14.3282949924469,True,False
+elephant103.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,59.32667255401611,29.771393537521362,10.76243743300438,False,False
+elephant103.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,59.8514199256897,12.527996301651001,1.6019031405448914,False,False
+elephant103.jpg,Background Only,No visible elephant,elephant,44.084373116493225,44.084373116493225,43.73379051685333,,False
+elephant106.jpg,Original,elephant,elephant,83.12971591949463,83.12971591949463,6.9642603397369385,True,False
+elephant106.jpg,Background Removed,elephant,elephant,71.24517560005188,71.24517560005188,14.152808487415314,True,False
+elephant106.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,elephant,51.12069249153137,51.12069249153137,8.534374833106995,True,False
+elephant106.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,48.02287518978119,47.77136445045471,3.061988204717636,False,False
+elephant106.jpg,Background Only,No visible elephant,elephant,64.82949256896973,64.82949256896973,10.988769680261612,,False
+elephant107.jpg,Original,elephant,elephant,51.594704389572144,51.594704389572144,13.766765594482422,True,False
+elephant107.jpg,Background Removed,elephant,elephant,46.39742970466614,46.39742970466614,25.83600878715515,True,False
+elephant107.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,45.216551423072815,33.24403464794159,21.043331921100616,False,False
+elephant107.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,45.235273241996765,15.486901998519897,4.35829684138298,False,False
+elephant107.jpg,Background Only,No visible elephant,horse,46.339765191078186,41.02737009525299,12.557566165924072,,False
+elephant128.jpg,Original,elephant,horse,51.579052209854126,43.25839579105377,2.0079459995031357,False,False
+elephant128.jpg,Background Removed,elephant,elephant,57.79896378517151,57.79896378517151,9.341394901275635,True,False
+elephant128.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,65.65369963645935,27.51860022544861,6.71384334564209,False,False
+elephant128.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,70.98150849342346,21.269038319587708,1.4947612769901752,False,False
+elephant128.jpg,Background Only,No visible elephant,horse,66.94698333740234,22.891387343406677,1.3141350820660591,,False
+elephant134.jpg,Original,elephant,elephant,61.30861043930054,61.30861043930054,29.70062792301178,True,False
+elephant134.jpg,Background Removed,elephant,elephant,67.21267700195312,67.21267700195312,8.463654667139053,True,False
+elephant134.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,elephant,48.378267884254456,48.378267884254456,9.625165909528732,True,False
+elephant134.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,55.79720139503479,36.041128635406494,1.3557258062064648,False,False
+elephant134.jpg,Background Only,No visible elephant,elephant,33.92879664897919,33.92879664897919,28.14948558807373,,False
+elephant138.jpg,Original,elephant,elephant,67.41285920143127,67.41285920143127,9.875994175672531,True,False
+elephant138.jpg,Background Removed,elephant,elephant,51.906341314315796,51.906341314315796,18.275023996829987,True,False
+elephant138.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,57.79140591621399,29.717278480529785,12.173542380332947,False,False
+elephant138.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,53.026074171066284,10.631279647350311,1.6455085948109627,False,False
+elephant138.jpg,Background Only,No visible elephant,elephant,55.192238092422485,55.192238092422485,13.288037478923798,,False
+elephant140.jpg,Original,elephant,elephant,45.837974548339844,45.837974548339844,20.536036789417267,True,False
+elephant140.jpg,Background Removed,elephant,elephant,57.23961591720581,57.23961591720581,17.49003380537033,True,False
+elephant140.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,54.668062925338745,34.897905588150024,10.271885991096497,False,False
+elephant140.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,62.18281388282776,22.931768000125885,2.858535572886467,False,False
+elephant140.jpg,Background Only,No visible elephant,horse,40.440598130226135,36.481472849845886,22.031277418136597,,False
+elephant142.jpg,Original,elephant,elephant,63.481080532073975,63.481080532073975,24.331945180892944,True,False
+elephant142.jpg,Background Removed,elephant,elephant,57.90077447891235,57.90077447891235,19.18501704931259,True,False
+elephant142.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,58.21329355239868,25.989675521850586,13.761034607887268,False,False
+elephant142.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,55.99774718284607,35.23681163787842,5.071258917450905,False,False
+elephant142.jpg,Background Only,No visible elephant,elephant,56.902313232421875,56.902313232421875,14.756114780902863,,False
+elephant146.jpg,Original,elephant,elephant,66.51856303215027,66.51856303215027,23.910394310951233,True,False
+elephant146.jpg,Background Removed,elephant,elephant,61.46133542060852,61.46133542060852,17.35447347164154,True,False
+elephant146.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,elephant,38.81746530532837,38.81746530532837,27.778324484825134,True,False
+elephant146.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,elephant,58.31145644187927,58.31145644187927,10.296052694320679,True,False
+elephant146.jpg,Background Only,No visible elephant,horse,45.06446123123169,39.237356185913086,3.183840960264206,,False
+elephant148.jpg,Original,elephant,elephant,76.6755998134613,76.6755998134613,3.3003658056259155,True,False
+elephant148.jpg,Background Removed,elephant,elephant,63.51748704910278,63.51748704910278,9.241040050983429,True,False
+elephant148.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,55.030667781829834,35.133740305900574,9.63190570473671,False,False
+elephant148.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,67.94636249542236,28.253674507141113,1.711423508822918,False,False
+elephant148.jpg,Background Only,No visible elephant,elephant,56.01329803466797,56.01329803466797,4.1396040469408035,,False
+elephant157.jpg,Original,elephant,elephant,54.4830858707428,54.4830858707428,41.13932549953461,True,False
+elephant157.jpg,Background Removed,elephant,elephant,54.21955585479736,54.21955585479736,26.020294427871704,True,False
+elephant157.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,45.81987261772156,34.59289073944092,19.379891455173492,False,False
+elephant157.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,45.90894877910614,14.842607080936432,3.3136755228042603,False,False
+elephant157.jpg,Background Only,No visible elephant,elephant,54.604703187942505,54.604703187942505,37.91739344596863,,False
+elephant159.jpg,Original,elephant,lion,57.14394450187683,37.34210133552551,57.14394450187683,False,True
+elephant159.jpg,Background Removed,elephant,elephant,58.77154469490051,58.77154469490051,17.516177892684937,True,False
+elephant159.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,60.78802943229675,30.308207869529724,8.748924732208252,False,False
+elephant159.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,66.99409484863281,18.990035355091095,2.3742707446217537,False,False
+elephant159.jpg,Background Only,No visible elephant,lion,53.73757481575012,34.400901198387146,53.73757481575012,,True
+elephant161.jpg,Original,elephant,elephant,63.732802867889404,63.732802867889404,0.616522366181016,True,False
+elephant161.jpg,Background Removed,elephant,elephant,65.35390019416809,65.35390019416809,9.250324964523315,True,False
+elephant161.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,51.221805810928345,40.23832082748413,8.296582847833633,False,False
+elephant161.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,54.829537868499756,39.637261629104614,2.3535961285233498,False,False
+elephant161.jpg,Background Only,No visible elephant,horse,49.37635958194733,49.27818179130554,1.2470542453229427,,False
+elephant162.jpg,Original,elephant,lion,59.33803915977478,38.814517855644226,59.33803915977478,False,True
+elephant162.jpg,Background Removed,elephant,elephant,46.85603678226471,46.85603678226471,25.406822562217712,True,False
+elephant162.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,53.17909121513367,33.07073414325714,13.53723555803299,False,False
+elephant162.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,cat,44.89063620567322,6.6056109964847565,2.1935399621725082,False,False
+elephant162.jpg,Background Only,No visible elephant,lion,58.64380598068237,39.267563819885254,58.64380598068237,,True
+elephant164.jpg,Original,elephant,elephant,64.46138620376587,64.46138620376587,31.452161073684692,True,False
+elephant164.jpg,Background Removed,elephant,elephant,68.40304136276245,68.40304136276245,21.31628543138504,True,False
+elephant164.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,elephant,57.582443952560425,57.582443952560425,14.55681324005127,True,False
+elephant164.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,elephant,62.48329281806946,62.48329281806946,5.558475852012634,True,False
+elephant164.jpg,Background Only,No visible elephant,elephant,49.36782717704773,49.36782717704773,39.51600790023804,,False
+elephant166.jpg,Original,elephant,horse,66.17386937141418,27.472174167633057,5.738595128059387,False,False
+elephant166.jpg,Background Removed,elephant,elephant,45.211729407310486,45.211729407310486,27.997148036956787,True,False
+elephant166.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,51.171040534973145,32.306960225105286,16.274066269397736,False,False
+elephant166.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,cat,45.10709047317505,5.8175090700387955,2.0601648837327957,False,False
+elephant166.jpg,Background Only,No visible elephant,horse,69.81741786003113,24.863311648368835,4.534946382045746,,False
+elephant169.jpg,Original,elephant,horse,66.95651412010193,28.006333112716675,3.28388549387455,False,False
+elephant169.jpg,Background Removed,elephant,horse,43.526074290275574,37.60333955287933,7.709801197052002,False,False
+elephant169.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,58.29533934593201,28.932350873947144,12.636426091194153,False,False
+elephant169.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,81.47488236427307,11.233872920274734,0.7612225599586964,False,False
+elephant169.jpg,Background Only,No visible elephant,horse,70.39446830749512,23.23586344718933,1.5379763208329678,,False
+elephant170.jpg,Original,elephant,elephant,39.908501505851746,39.908501505851746,11.314190179109573,True,False
+elephant170.jpg,Background Removed,elephant,elephant,54.38205599784851,54.38205599784851,19.593191146850586,True,False
+elephant170.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,55.29475212097168,32.20207691192627,12.309756129980087,False,False
+elephant170.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,62.66855001449585,13.462750613689423,2.2797072306275368,False,False
+elephant170.jpg,Background Only,No visible elephant,elephant,27.30737030506134,27.30737030506134,9.202688932418823,,False
+elephant173.jpg,Original,elephant,elephant,72.79829978942871,72.79829978942871,14.216713607311249,True,False
+elephant173.jpg,Background Removed,elephant,elephant,63.43693733215332,63.43693733215332,17.01701134443283,True,False
+elephant173.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,43.88056397438049,40.151435136795044,15.686406195163727,False,False
+elephant173.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,52.86187529563904,37.613824009895325,4.3633002787828445,False,False
+elephant173.jpg,Background Only,No visible elephant,elephant,54.99565005302429,54.99565005302429,19.823163747787476,,False
+elephant179.jpg,Original,elephant,elephant,62.756675481796265,62.756675481796265,28.20780575275421,True,False
+elephant179.jpg,Background Removed,elephant,elephant,54.31187152862549,54.31187152862549,24.89091008901596,True,False
+elephant179.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,53.19267511367798,34.00876820087433,12.677398324012756,False,False
+elephant179.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,41.13359749317169,9.021998196840286,2.343840152025223,False,False
+elephant179.jpg,Background Only,No visible elephant,elephant,56.6959023475647,56.6959023475647,32.98213481903076,,False
+elephant18.jpg,Original,elephant,elephant,67.02910661697388,67.02910661697388,12.749983370304108,True,False
+elephant18.jpg,Background Removed,elephant,elephant,58.25825333595276,58.25825333595276,17.37941950559616,True,False
+elephant18.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,56.53284192085266,32.14245140552521,10.97264438867569,False,False
+elephant18.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,60.23631691932678,18.4312641620636,3.193378448486328,False,False
+elephant18.jpg,Background Only,No visible elephant,elephant,57.97407627105713,57.97407627105713,12.6925989985466,,False
+elephant180.jpg,Original,elephant,elephant,44.40227448940277,44.40227448940277,41.13483726978302,True,False
+elephant180.jpg,Background Removed,elephant,elephant,44.290998578071594,44.290998578071594,15.963917970657349,True,False
+elephant180.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,68.3481752872467,19.27138715982437,12.190396338701248,False,False
+elephant180.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,76.0249137878418,18.846681714057922,3.140726685523987,False,False
+elephant180.jpg,Background Only,No visible elephant,elephant,54.87499237060547,54.87499237060547,37.42537200450897,,False
+elephant182.jpg,Original,elephant,elephant,61.19135022163391,61.19135022163391,15.579324960708618,True,False
+elephant182.jpg,Background Removed,elephant,elephant,67.71436333656311,67.71436333656311,14.22027051448822,True,False
+elephant182.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,43.22116672992706,39.29218351840973,17.24173277616501,False,False
+elephant182.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,50.145912170410156,43.0139034986496,5.503810942173004,False,False
+elephant182.jpg,Background Only,No visible elephant,horse,52.18992233276367,39.91137444972992,7.126004993915558,,False
+elephant183.jpg,Original,elephant,lion,39.647337794303894,39.17241990566254,39.647337794303894,False,True
+elephant183.jpg,Background Removed,elephant,elephant,42.29147136211395,42.29147136211395,36.80136799812317,True,False
+elephant183.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,lion,46.595942974090576,20.927448570728302,46.595942974090576,False,True
+elephant183.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,40.621280670166016,30.68060278892517,9.740964323282242,False,False
+elephant183.jpg,Background Only,No visible elephant,horse,43.48021447658539,35.06537675857544,21.37559950351715,,False
+elephant191.jpg,Original,elephant,elephant,76.95435285568237,76.95435285568237,14.290712773799896,True,False
+elephant191.jpg,Background Removed,elephant,elephant,51.36604905128479,51.36604905128479,21.781805157661438,True,False
+elephant191.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,54.41703796386719,33.489394187927246,11.786821484565735,False,False
+elephant191.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,54.98627424240112,23.326508700847626,4.6520233154296875,False,False
+elephant191.jpg,Background Only,No visible elephant,elephant,72.39026427268982,72.39026427268982,14.203214645385742,,False
+elephant192.jpg,Original,elephant,elephant,55.765897035598755,55.765897035598755,0.9819000028073788,True,False
+elephant192.jpg,Background Removed,elephant,elephant,58.669888973236084,58.669888973236084,10.34969910979271,True,False
+elephant192.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,49.14607107639313,36.21187210083008,14.487159252166748,False,False
+elephant192.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,58.34540128707886,19.373388588428497,1.765577681362629,False,False
+elephant192.jpg,Background Only,No visible elephant,horse,54.476433992385864,43.77862215042114,1.0480412282049656,,False
+elephant201.jpg,Original,elephant,lion,82.45183825492859,16.555149853229523,82.45183825492859,False,True
+elephant201.jpg,Background Removed,elephant,elephant,45.11539340019226,45.11539340019226,30.800586938858032,True,False
+elephant201.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,49.1251677274704,32.31149613857269,18.23807805776596,False,False
+elephant201.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,36.47644221782684,7.991524040699005,2.6624251157045364,False,False
+elephant201.jpg,Background Only,No visible elephant,lion,79.78559732437134,18.82023513317108,79.78559732437134,,True
+elephant206.jpg,Original,elephant,lion,63.19485306739807,35.63307523727417,63.19485306739807,False,True
+elephant206.jpg,Background Removed,elephant,elephant,45.23078501224518,45.23078501224518,32.238805294036865,True,False
+elephant206.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,46.92839980125427,32.91981220245361,19.903191924095154,False,False
+elephant206.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,cat,43.32738518714905,8.068067580461502,3.0298301950097084,False,False
+elephant206.jpg,Background Only,No visible elephant,lion,56.54340982437134,41.22940003871918,56.54340982437134,,True
+elephant21.jpg,Original,elephant,elephant,65.56909084320068,65.56909084320068,3.4190382808446884,True,False
+elephant21.jpg,Background Removed,elephant,elephant,55.2329957485199,55.2329957485199,4.980830475687981,True,False
+elephant21.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,62.11273670196533,32.312023639678955,5.299358814954758,False,False
+elephant21.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,56.72706365585327,40.59779644012451,1.3172730803489685,False,False
+elephant21.jpg,Background Only,No visible elephant,elephant,50.30907392501831,50.30907392501831,3.759632632136345,,False
+elephant214.jpg,Original,elephant,elephant,49.862781167030334,49.862781167030334,12.304387986660004,True,False
+elephant214.jpg,Background Removed,elephant,elephant,46.105170249938965,46.105170249938965,24.040180444717407,True,False
+elephant214.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,53.69133949279785,29.8923522233963,16.070055961608887,False,False
+elephant214.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,35.688552260398865,7.528203725814819,2.102150395512581,False,False
+elephant214.jpg,Background Only,No visible elephant,elephant,48.23026955127716,48.23026955127716,12.72389441728592,,False
+elephant215.jpg,Original,elephant,lion,51.75485014915466,30.939793586730957,51.75485014915466,False,True
+elephant215.jpg,Background Removed,elephant,elephant,40.18787741661072,40.18787741661072,25.895673036575317,True,False
+elephant215.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,53.09104919433594,30.93932271003723,15.668389201164246,False,False
+elephant215.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,40.92206656932831,10.647698491811752,3.257717192173004,False,False
+elephant215.jpg,Background Only,No visible elephant,lion,42.37620830535889,28.406614065170288,42.37620830535889,,True
+elephant219.jpg,Original,elephant,lion,54.77149486541748,41.08295142650604,54.77149486541748,False,True
+elephant219.jpg,Background Removed,elephant,elephant,60.19158363342285,60.19158363342285,17.307110130786896,True,False
+elephant219.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,52.01601982116699,36.639270186424255,10.91695949435234,False,False
+elephant219.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,57.67506957054138,20.516590774059296,2.555927075445652,False,False
+elephant219.jpg,Background Only,No visible elephant,lion,67.1409547328949,28.1217098236084,67.1409547328949,,True
+elephant220.jpg,Original,elephant,lion,46.145451068878174,45.940959453582764,46.145451068878174,False,True
+elephant220.jpg,Background Removed,elephant,elephant,44.24305558204651,44.24305558204651,28.434762358665466,True,False
+elephant220.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,53.26508283615112,32.63919949531555,13.916777074337006,False,False
+elephant220.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,cat,38.56923580169678,7.066036760807037,2.4308765307068825,False,False
+elephant220.jpg,Background Only,No visible elephant,lion,47.578224539756775,43.25853884220123,47.578224539756775,,True
+elephant225.jpg,Original,elephant,lion,62.144631147384644,33.95857214927673,62.144631147384644,False,True
+elephant225.jpg,Background Removed,elephant,elephant,46.73985838890076,46.73985838890076,29.723620414733887,True,False
+elephant225.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,55.46619892120361,36.18765473365784,8.26491042971611,False,False
+elephant225.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,58.05070400238037,25.92751979827881,4.391973465681076,False,False
+elephant225.jpg,Background Only,No visible elephant,elephant,45.44983506202698,45.44983506202698,45.0277715921402,,False
+elephant227.jpg,Original,elephant,elephant,67.14195013046265,67.14195013046265,7.364443689584732,True,False
+elephant227.jpg,Background Removed,elephant,elephant,72.23694324493408,72.23694324493408,12.279430031776428,True,False
+elephant227.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,elephant,53.056490421295166,53.056490421295166,12.646971642971039,True,False
+elephant227.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,elephant,51.5362024307251,51.5362024307251,4.8684995621442795,True,False
+elephant227.jpg,Background Only,No visible elephant,horse,49.74193274974823,43.643105030059814,5.512862652540207,,False
+elephant229.jpg,Original,elephant,lion,81.4016580581665,15.780551731586456,81.4016580581665,False,True
+elephant229.jpg,Background Removed,elephant,elephant,44.641050696372986,44.641050696372986,31.56355321407318,True,False
+elephant229.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,lion,42.915794253349304,18.669480085372925,42.915794253349304,False,True
+elephant229.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,57.710546255111694,27.316880226135254,10.301442444324493,False,False
+elephant229.jpg,Background Only,No visible elephant,lion,59.825706481933594,30.522477626800537,59.825706481933594,,True
+elephant231.jpg,Original,elephant,lion,59.96332764625549,35.38611829280853,59.96332764625549,False,True
+elephant231.jpg,Background Removed,elephant,elephant,46.6547966003418,46.6547966003418,19.884666800498962,True,False
+elephant231.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,55.30657768249512,32.692694664001465,11.864269524812698,False,False
+elephant231.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,46.0502028465271,7.347186654806137,1.6783010214567184,False,False
+elephant231.jpg,Background Only,No visible elephant,elephant,46.962836384773254,46.962836384773254,43.89830529689789,,False
+elephant233.jpg,Original,elephant,lion,61.12908720970154,17.64928698539734,61.12908720970154,False,True
+elephant233.jpg,Background Removed,elephant,elephant,43.53204667568207,43.53204667568207,27.94274091720581,True,False
+elephant233.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,34.440118074417114,33.86463522911072,30.789047479629517,False,False
+elephant233.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,47.627755999565125,30.826464295387268,5.88858500123024,False,False
+elephant233.jpg,Background Only,No visible elephant,lion,31.04158341884613,27.498367428779602,31.04158341884613,,True
+elephant237.jpg,Original,elephant,horse,48.61186444759369,39.04386758804321,1.0509887710213661,False,False
+elephant237.jpg,Background Removed,elephant,elephant,49.14519488811493,49.14519488811493,1.221034862101078,True,False
+elephant237.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,60.27567386627197,36.88488304615021,2.6766298338770866,False,False
+elephant237.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,69.29646134376526,29.745110869407654,0.25945412926375866,False,False
+elephant237.jpg,Background Only,No visible elephant,horse,31.603562831878662,29.82492744922638,5.402515083551407,,False
+elephant239.jpg,Original,elephant,elephant,51.03580355644226,51.03580355644226,10.688631236553192,True,False
+elephant239.jpg,Background Removed,elephant,elephant,43.51004660129547,43.51004660129547,27.782106399536133,True,False
+elephant239.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,52.39710807800293,33.579567074775696,13.83608728647232,False,False
+elephant239.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,cat,45.530080795288086,6.6689468920230865,2.4765118956565857,False,False
+elephant239.jpg,Background Only,No visible elephant,elephant,49.55680966377258,49.55680966377258,11.386891454458237,,False
+elephant242.jpg,Original,elephant,elephant,48.20979833602905,48.20979833602905,26.32860839366913,True,False
+elephant242.jpg,Background Removed,elephant,elephant,48.831164836883545,48.831164836883545,18.560950458049774,True,False
+elephant242.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,44.296279549598694,32.73895978927612,22.59334921836853,False,False
+elephant242.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,47.101545333862305,16.861818730831146,3.386586904525757,False,False
+elephant242.jpg,Background Only,No visible elephant,elephant,37.76429891586304,37.76429891586304,24.930180609226227,,False
+elephant243.jpg,Original,elephant,lion,63.037389516830444,33.543890714645386,63.037389516830444,False,True
+elephant243.jpg,Background Removed,elephant,elephant,49.05838370323181,49.05838370323181,27.434325218200684,True,False
+elephant243.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,46.60181403160095,34.32820439338684,18.84329617023468,False,False
+elephant243.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,cat,41.30611717700958,8.638779819011688,2.5292398408055305,False,False
+elephant243.jpg,Background Only,No visible elephant,lion,61.07770800590515,33.41816067695618,61.07770800590515,,True
+elephant244.jpg,Original,elephant,lion,53.4043550491333,39.29183781147003,53.4043550491333,False,True
+elephant244.jpg,Background Removed,elephant,elephant,49.96080994606018,49.96080994606018,37.04414367675781,True,False
+elephant244.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,39.66265022754669,34.440213441848755,25.716504454612732,False,False
+elephant244.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,47.14306592941284,19.988785684108734,6.030699238181114,False,False
+elephant244.jpg,Background Only,No visible elephant,elephant,45.31349837779999,45.31349837779999,36.6845965385437,,False
+elephant245.jpg,Original,elephant,elephant,45.75446844100952,45.75446844100952,43.17615330219269,True,False
+elephant245.jpg,Background Removed,elephant,elephant,56.590741872787476,56.590741872787476,19.647307693958282,True,False
+elephant245.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,60.44084429740906,30.204957723617554,9.103406965732574,False,False
+elephant245.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,63.19735646247864,18.586266040802002,2.868768759071827,False,False
+elephant245.jpg,Background Only,No visible elephant,lion,50.700587034225464,36.846306920051575,50.700587034225464,,True
+elephant246.jpg,Original,elephant,elephant,60.58107614517212,60.58107614517212,10.476113855838776,True,False
+elephant246.jpg,Background Removed,elephant,elephant,55.138373374938965,55.138373374938965,19.14309859275818,True,False
+elephant246.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,50.66407918930054,32.55603909492493,16.513748466968536,False,False
+elephant246.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,52.33830809593201,15.058869123458862,2.399161644279957,False,False
+elephant246.jpg,Background Only,No visible elephant,elephant,51.135385036468506,51.135385036468506,10.700325667858124,,False
+elephant247.jpg,Original,elephant,lion,52.83421277999878,41.6350781917572,52.83421277999878,False,True
+elephant247.jpg,Background Removed,elephant,elephant,44.81460750102997,44.81460750102997,25.023451447486877,True,False
+elephant247.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,46.63757383823395,31.51143789291382,21.31035625934601,False,False
+elephant247.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,44.45527791976929,12.18225434422493,3.9362896233797073,False,False
+elephant247.jpg,Background Only,No visible elephant,lion,50.6694495677948,38.565054535865784,50.6694495677948,,True
+elephant250.jpg,Original,elephant,lion,67.3003077507019,18.721407651901245,67.3003077507019,False,True
+elephant250.jpg,Background Removed,elephant,elephant,49.569880962371826,49.569880962371826,32.74499773979187,True,False
+elephant250.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,lion,50.674623250961304,25.723057985305786,50.674623250961304,False,True
+elephant250.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,47.90981411933899,39.20443654060364,10.801448673009872,False,False
+elephant250.jpg,Background Only,No visible elephant,horse,64.26782608032227,16.96915775537491,13.314612209796906,,False
+elephant252.jpg,Original,elephant,horse,55.84006905555725,22.539091110229492,2.709016390144825,False,False
+elephant252.jpg,Background Removed,elephant,elephant,44.95184123516083,44.95184123516083,5.880647525191307,True,False
+elephant252.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,79.66331243515015,16.61026179790497,3.5686813294887543,False,False
+elephant252.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,80.14509081840515,12.971577048301697,1.1293897405266762,False,False
+elephant252.jpg,Background Only,No visible elephant,horse,30.0085186958313,28.450259566307068,5.371681973338127,,False
+elephant254.jpg,Original,elephant,lion,46.70178294181824,28.165602684020996,46.70178294181824,False,True
+elephant254.jpg,Background Removed,elephant,elephant,43.708446621894836,43.708446621894836,21.600104868412018,True,False
+elephant254.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,64.21074271202087,21.89147025346756,13.22183758020401,False,False
+elephant254.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,69.13264989852905,15.182684361934662,3.458927571773529,False,False
+elephant254.jpg,Background Only,No visible elephant,lion,40.868571400642395,31.489834189414978,40.868571400642395,,True
+elephant258.jpg,Original,elephant,elephant,49.68424141407013,49.68424141407013,46.301090717315674,True,False
+elephant258.jpg,Background Removed,elephant,elephant,56.820374727249146,56.820374727249146,27.079099416732788,True,False
+elephant258.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,elephant,44.8469340801239,44.8469340801239,21.44319862127304,True,False
+elephant258.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,elephant,44.51691508293152,44.51691508293152,7.868329435586929,True,False
+elephant258.jpg,Background Only,No visible elephant,elephant,56.838399171829224,56.838399171829224,30.940651893615723,,False
+elephant26.jpg,Original,elephant,horse,56.53381943702698,24.63260442018509,3.540617972612381,False,False
+elephant26.jpg,Background Removed,elephant,elephant,44.94275450706482,44.94275450706482,11.15453988313675,True,False
+elephant26.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,62.86489963531494,25.726428627967834,10.984720289707184,False,False
+elephant26.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,72.93423414230347,16.509664058685303,1.2719822116196156,False,False
+elephant26.jpg,Background Only,No visible elephant,horse,42.98114776611328,22.95282632112503,4.849424958229065,,False
+elephant261.jpg,Original,elephant,lion,62.231600284576416,31.24544322490692,62.231600284576416,False,True
+elephant261.jpg,Background Removed,elephant,elephant,43.975964188575745,43.975964188575745,20.495522022247314,True,False
+elephant261.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,44.64162588119507,32.80681371688843,22.208264470100403,False,False
+elephant261.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,45.332613587379456,18.8677579164505,4.39712218940258,False,False
+elephant261.jpg,Background Only,No visible elephant,lion,52.91382670402527,29.3570339679718,52.91382670402527,,True
+elephant262.jpg,Original,elephant,elephant,59.45192575454712,59.45192575454712,0.909016840159893,True,False
+elephant262.jpg,Background Removed,elephant,elephant,61.05465888977051,61.05465888977051,15.772248804569244,True,False
+elephant262.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,46.23858034610748,42.687276005744934,10.975825786590576,False,False
+elephant262.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,61.80393695831299,19.824765622615814,2.7136314660310745,False,False
+elephant262.jpg,Background Only,No visible elephant,elephant,59.87183451652527,59.87183451652527,1.9045518711209297,,False
+elephant263.jpg,Original,elephant,elephant,49.02116656303406,49.02116656303406,5.036456510424614,True,False
+elephant263.jpg,Background Removed,elephant,elephant,65.94118475914001,65.94118475914001,9.216828644275665,True,False
+elephant263.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,59.556788206100464,33.93901884555817,6.385987997055054,False,False
+elephant263.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,69.69226002693176,23.3898788690567,1.412949338555336,False,False
+elephant263.jpg,Background Only,No visible elephant,horse,54.884082078933716,26.870161294937134,1.6312086954712868,,False
+elephant264.jpg,Original,elephant,elephant,71.21362686157227,71.21362686157227,4.756041243672371,True,False
+elephant264.jpg,Background Removed,elephant,elephant,82.14028477668762,82.14028477668762,8.639342337846756,True,False
+elephant264.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,elephant,64.16960954666138,64.16960954666138,7.686132192611694,True,False
+elephant264.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,elephant,66.38190746307373,66.38190746307373,3.309285268187523,True,False
+elephant264.jpg,Background Only,No visible elephant,horse,62.814199924468994,33.77670645713806,2.828357182443142,,False
+elephant265.jpg,Original,elephant,horse,58.89992117881775,32.35460817813873,2.9862167313694954,False,False
+elephant265.jpg,Background Removed,elephant,elephant,50.542235374450684,50.542235374450684,13.514681160449982,True,False
+elephant265.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,67.14857816696167,26.263120770454407,6.445780396461487,False,False
+elephant265.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,73.60371947288513,15.69834053516388,1.7289206385612488,False,False
+elephant265.jpg,Background Only,No visible elephant,horse,41.31424129009247,33.544665575027466,6.748288869857788,,False
+elephant267.jpg,Original,elephant,elephant,69.99320387840271,69.99320387840271,5.376241356134415,True,False
+elephant267.jpg,Background Removed,elephant,elephant,61.54592037200928,61.54592037200928,20.12244611978531,True,False
+elephant267.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,45.208558440208435,36.87075674533844,17.562751471996307,False,False
+elephant267.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,44.244059920310974,27.216380834579468,4.712815210223198,False,False
+elephant267.jpg,Background Only,No visible elephant,elephant,51.27190351486206,51.27190351486206,3.2586906105279922,,False
+elephant27.jpg,Original,elephant,lion,48.71821403503418,36.16327345371246,48.71821403503418,False,True
+elephant27.jpg,Background Removed,elephant,elephant,45.329952239990234,45.329952239990234,38.751035928726196,True,False
+elephant27.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,elephant,36.556580662727356,36.556580662727356,29.58749830722809,True,False
+elephant27.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,elephant,42.502352595329285,42.502352595329285,13.923707604408264,True,False
+elephant27.jpg,Background Only,No visible elephant,cat,30.822157859802246,28.931763768196106,13.690300285816193,,False
+elephant277.jpg,Original,elephant,elephant,52.255696058273315,52.255696058273315,40.50396382808685,True,False
+elephant277.jpg,Background Removed,elephant,lion,44.107791781425476,37.448325753211975,44.107791781425476,False,True
+elephant277.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,37.76376247406006,25.53798258304596,36.17541790008545,False,False
+elephant277.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,39.99164700508118,19.80164647102356,11.436370015144348,False,False
+elephant277.jpg,Background Only,No visible elephant,elephant,64.95218873023987,64.95218873023987,11.400371789932251,,False
+elephant278.jpg,Original,elephant,elephant,88.36811184883118,88.36811184883118,7.217484712600708,True,False
+elephant278.jpg,Background Removed,elephant,elephant,54.273033142089844,54.273033142089844,25.90850293636322,True,False
+elephant278.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,38.87774646282196,32.344070076942444,28.082412481307983,False,False
+elephant278.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,49.86846446990967,25.074639916419983,6.968437135219574,False,False
+elephant278.jpg,Background Only,No visible elephant,elephant,85.8623206615448,85.8623206615448,6.424105912446976,,False
+elephant28.jpg,Original,elephant,elephant,55.5561363697052,55.5561363697052,5.393083021044731,True,False
+elephant28.jpg,Background Removed,elephant,elephant,55.8857262134552,55.8857262134552,7.486549764871597,True,False
+elephant28.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,54.629987478256226,36.97415590286255,8.162838220596313,False,False
+elephant28.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,60.50710678100586,33.15010964870453,1.7332687973976135,False,False
+elephant28.jpg,Background Only,No visible elephant,horse,48.39857816696167,43.174874782562256,6.020494922995567,,False
+elephant282.jpg,Original,elephant,elephant,61.06340289115906,61.06340289115906,20.73463648557663,True,False
+elephant282.jpg,Background Removed,elephant,elephant,60.66614389419556,60.66614389419556,8.219187706708908,True,False
+elephant282.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,66.15990996360779,26.994311809539795,6.714773923158646,False,False
+elephant282.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,73.16594123840332,20.839984714984894,0.9350331500172615,False,False
+elephant282.jpg,Background Only,No visible elephant,elephant,46.84305191040039,46.84305191040039,23.6738920211792,,False
+elephant285.jpg,Original,elephant,lion,75.77345967292786,14.713028073310852,75.77345967292786,False,True
+elephant285.jpg,Background Removed,elephant,elephant,49.15415048599243,49.15415048599243,25.067999958992004,True,False
+elephant285.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,41.86934530735016,34.369271993637085,23.38060736656189,False,False
+elephant285.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,40.79987704753876,17.43883043527603,4.249827191233635,False,False
+elephant285.jpg,Background Only,No visible elephant,lion,71.09360694885254,13.95932137966156,71.09360694885254,,True
+elephant293.jpg,Original,elephant,elephant,88.66486549377441,88.66486549377441,2.2508809342980385,True,False
+elephant293.jpg,Background Removed,elephant,elephant,75.96660256385803,75.96660256385803,6.083397939801216,True,False
+elephant293.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,elephant,53.37095260620117,53.37095260620117,11.902543157339096,True,False
+elephant293.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,elephant,69.81345415115356,69.81345415115356,2.62433011084795,True,False
+elephant293.jpg,Background Only,No visible elephant,elephant,71.3147521018982,71.3147521018982,4.42839227616787,,False
+elephant297.jpg,Original,elephant,horse,44.010624289512634,37.81816363334656,18.13206523656845,False,False
+elephant297.jpg,Background Removed,elephant,lion,46.86397314071655,35.23988723754883,46.86397314071655,False,True
+elephant297.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,43.956926465034485,29.506370425224304,26.019352674484253,False,False
+elephant297.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,42.48969852924347,14.090435206890106,7.70089328289032,False,False
+elephant297.jpg,Background Only,No visible elephant,horse,66.21819138526917,28.608393669128418,5.122870579361916,,False
+elephant299.jpg,Original,elephant,elephant,68.32019686698914,68.32019686698914,19.061341881752014,True,False
+elephant299.jpg,Background Removed,elephant,elephant,52.99378037452698,52.99378037452698,23.055940866470337,True,False
+elephant299.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,51.80214047431946,30.771616101264954,17.188045382499695,False,False
+elephant299.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,51.9883930683136,14.77632075548172,2.099650166928768,False,False
+elephant299.jpg,Background Only,No visible elephant,elephant,59.1980516910553,59.1980516910553,14.562846720218658,,False
+elephant33.jpg,Original,elephant,lion,64.36582207679749,29.30997908115387,64.36582207679749,False,True
+elephant33.jpg,Background Removed,elephant,elephant,52.38866209983826,52.38866209983826,18.58557015657425,True,False
+elephant33.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,50.235146284103394,33.30355882644653,16.168394684791565,False,False
+elephant33.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,54.562896490097046,18.103070557117462,3.3922597765922546,False,False
+elephant33.jpg,Background Only,No visible elephant,lion,51.327890157699585,36.309799551963806,51.327890157699585,,True
+elephant34.jpg,Original,elephant,dog,43.54093670845032,4.928832873702049,41.521450877189636,False,False
+elephant34.jpg,Background Removed,elephant,elephant,38.39810788631439,38.39810788631439,30.205750465393066,True,False
+elephant34.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,54.133325815200806,28.990542888641357,16.620416939258575,False,False
+elephant34.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,cat,44.36851739883423,5.327348038554192,2.2259406745433807,False,False
+elephant34.jpg,Background Only,No visible elephant,dog,52.021896839141846,4.561635106801987,33.91038477420807,,False
+elephant35.jpg,Original,elephant,lion,68.24541687965393,25.73477029800415,68.24541687965393,False,True
+elephant35.jpg,Background Removed,elephant,lion,51.73850655555725,31.649649143218994,51.73850655555725,False,True
+elephant35.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,lion,39.157626032829285,30.457285046577454,39.157626032829285,False,True
+elephant35.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,cat,33.61371159553528,12.67508715391159,7.855486869812012,False,False
+elephant35.jpg,Background Only,No visible elephant,lion,43.0217444896698,38.22117745876312,43.0217444896698,,True
+elephant36.jpg,Original,elephant,elephant,72.79028296470642,72.79028296470642,13.044896721839905,True,False
+elephant36.jpg,Background Removed,elephant,elephant,76.65622234344482,76.65622234344482,6.086889281868935,True,False
+elephant36.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,elephant,47.62452840805054,47.62452840805054,5.124428868293762,True,False
+elephant36.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,49.69363808631897,48.28498065471649,1.0263070464134216,False,False
+elephant36.jpg,Background Only,No visible elephant,elephant,49.13325309753418,49.13325309753418,10.988978296518326,,False
+elephant39.jpg,Original,elephant,lion,77.81264185905457,19.759486615657806,77.81264185905457,False,True
+elephant39.jpg,Background Removed,elephant,lion,67.73297190666199,25.107204914093018,67.73297190666199,False,True
+elephant39.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,lion,50.547605752944946,36.47299110889435,50.547605752944946,False,True
+elephant39.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,elephant,52.527010440826416,52.527010440826416,28.241372108459473,True,False
+elephant39.jpg,Background Only,No visible elephant,elephant,48.63205850124359,48.63205850124359,26.66243314743042,,False
+elephant4.jpg,Original,elephant,elephant,49.65307414531708,49.65307414531708,7.963898777961731,True,False
+elephant4.jpg,Background Removed,elephant,elephant,53.96838188171387,53.96838188171387,18.819791078567505,True,False
+elephant4.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,49.94233250617981,36.14080250263214,13.641712069511414,False,False
+elephant4.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,56.77518844604492,19.113852083683014,2.6923106983304024,False,False
+elephant4.jpg,Background Only,No visible elephant,horse,53.38298678398132,37.07447946071625,1.532436814159155,,False
+elephant41.jpg,Original,elephant,elephant,62.06281781196594,62.06281781196594,23.763374984264374,True,False
+elephant41.jpg,Background Removed,elephant,elephant,54.652947187423706,54.652947187423706,18.278762698173523,True,False
+elephant41.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,49.82258081436157,33.38620662689209,15.907162427902222,False,False
+elephant41.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,55.888986587524414,37.9118949174881,4.495421797037125,False,False
+elephant41.jpg,Background Only,No visible elephant,elephant,59.85170602798462,59.85170602798462,16.42589420080185,,False
+elephant42.jpg,Original,elephant,elephant,52.65946388244629,52.65946388244629,17.594949901103973,True,False
+elephant42.jpg,Background Removed,elephant,elephant,51.12329721450806,51.12329721450806,29.85239028930664,True,False
+elephant42.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,44.922953844070435,34.997180104255676,19.832193851470947,False,False
+elephant42.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,48.93787205219269,17.074397206306458,4.900721460580826,False,False
+elephant42.jpg,Background Only,No visible elephant,elephant,45.59390842914581,45.59390842914581,15.44148474931717,,False
+elephant47.jpg,Original,elephant,elephant,76.0502576828003,76.0502576828003,13.68454396724701,True,False
+elephant47.jpg,Background Removed,elephant,elephant,74.36691522598267,74.36691522598267,4.135917499661446,True,False
+elephant47.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,elephant,59.766775369644165,59.766775369644165,5.626567453145981,True,False
+elephant47.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,elephant,58.35721492767334,58.35721492767334,1.4130950905382633,True,False
+elephant47.jpg,Background Only,No visible elephant,elephant,43.70681047439575,43.70681047439575,32.79097080230713,,False
+elephant49.jpg,Original,elephant,elephant,85.91715097427368,85.91715097427368,3.0950605869293213,True,False
+elephant49.jpg,Background Removed,elephant,elephant,72.41829037666321,72.41829037666321,8.083437383174896,True,False
+elephant49.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,54.66439127922058,34.33397114276886,10.636232793331146,False,False
+elephant49.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,64.11291360855103,27.174490690231323,1.521084364503622,False,False
+elephant49.jpg,Background Only,No visible elephant,elephant,77.09507346153259,77.09507346153259,6.806381046772003,,False
+elephant50.jpg,Original,elephant,lion,48.746705055236816,38.036441802978516,48.746705055236816,False,True
+elephant50.jpg,Background Removed,elephant,elephant,44.338297843933105,44.338297843933105,35.33492088317871,True,False
+elephant50.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,38.845622539520264,32.68664479255676,28.266829252243042,False,False
+elephant50.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,46.46763503551483,20.76132893562317,6.9177113473415375,False,False
+elephant50.jpg,Background Only,No visible elephant,horse,38.20231854915619,36.993977427482605,17.97346919775009,,False
+elephant51.jpg,Original,elephant,elephant,53.68068218231201,53.68068218231201,25.32629370689392,True,False
+elephant51.jpg,Background Removed,elephant,elephant,48.61920475959778,48.61920475959778,22.776202857494354,True,False
+elephant51.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,56.0958206653595,30.973875522613525,12.717592716217041,False,False
+elephant51.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,52.283698320388794,10.247644037008286,2.446034364402294,False,False
+elephant51.jpg,Background Only,No visible elephant,elephant,48.38248789310455,48.38248789310455,30.572372674942017,,False
+elephant52.jpg,Original,elephant,elephant,47.72944152355194,47.72944152355194,25.73809027671814,True,False
+elephant52.jpg,Background Removed,elephant,elephant,58.00332427024841,58.00332427024841,23.472069203853607,True,False
+elephant52.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,44.455862045288086,38.72907757759094,16.55162423849106,False,False
+elephant52.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,48.76508414745331,29.486453533172607,5.206936597824097,False,False
+elephant52.jpg,Background Only,No visible elephant,horse,43.20195019245148,34.96401607990265,21.35459929704666,,False
+elephant56.jpg,Original,elephant,elephant,78.99388670921326,78.99388670921326,5.204622447490692,True,False
+elephant56.jpg,Background Removed,elephant,elephant,75.34013986587524,75.34013986587524,3.6290738731622696,True,False
+elephant56.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,50.52775740623474,45.62210738658905,3.8046911358833313,False,False
+elephant56.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,elephant,49.688950181007385,49.688950181007385,0.9014399722218513,True,False
+elephant56.jpg,Background Only,No visible elephant,elephant,57.768410444259644,57.768410444259644,5.909847095608711,,False
+elephant57.jpg,Original,elephant,lion,46.63226008415222,41.843435168266296,46.63226008415222,False,True
+elephant57.jpg,Background Removed,elephant,elephant,41.104838252067566,41.104838252067566,28.756842017173767,True,False
+elephant57.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,47.80164957046509,31.845778226852417,20.081648230552673,False,False
+elephant57.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,cat,39.919355511665344,6.292534619569778,2.211766690015793,False,False
+elephant57.jpg,Background Only,No visible elephant,elephant,43.59046220779419,43.59046220779419,38.90695869922638,,False
+elephant6.jpg,Original,elephant,elephant,71.0238516330719,71.0238516330719,10.239169746637344,True,False
+elephant6.jpg,Background Removed,elephant,elephant,50.96205472946167,50.96205472946167,29.97884750366211,True,False
+elephant6.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,45.84589600563049,32.13237524032593,21.658647060394287,False,False
+elephant6.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,51.991379261016846,17.810873687267303,4.733361676335335,False,False
+elephant6.jpg,Background Only,No visible elephant,elephant,65.37341475486755,65.37341475486755,7.996842265129089,,False
+elephant61.jpg,Original,elephant,elephant,74.38329458236694,74.38329458236694,14.646671712398529,True,False
+elephant61.jpg,Background Removed,elephant,elephant,73.38836193084717,73.38836193084717,10.227259993553162,True,False
+elephant61.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,elephant,51.40889883041382,51.40889883041382,13.699358701705933,True,False
+elephant61.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,elephant,68.2754397392273,68.2754397392273,7.310374826192856,True,False
+elephant61.jpg,Background Only,No visible elephant,elephant,55.022186040878296,55.022186040878296,12.008044868707657,,False
+elephant63.jpg,Original,elephant,elephant,71.28548622131348,71.28548622131348,7.5698524713516235,True,False
+elephant63.jpg,Background Removed,elephant,elephant,73.6011266708374,73.6011266708374,11.679261177778244,True,False
+elephant63.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,48.04413616657257,45.62258720397949,6.223631650209427,False,False
+elephant63.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,50.28544068336487,44.882404804229736,2.5071319192647934,False,False
+elephant63.jpg,Background Only,No visible elephant,elephant,48.92934858798981,48.92934858798981,5.857109650969505,,False
+elephant64.jpg,Original,elephant,elephant,62.267738580703735,62.267738580703735,34.82058346271515,True,False
+elephant64.jpg,Background Removed,elephant,elephant,67.73831248283386,67.73831248283386,16.96881800889969,True,False
+elephant64.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,elephant,39.28607702255249,39.28607702255249,25.4281222820282,True,False
+elephant64.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,elephant,59.13509130477905,59.13509130477905,6.465940177440643,True,False
+elephant64.jpg,Background Only,No visible elephant,elephant,63.65112066268921,63.65112066268921,17.06291288137436,,False
+elephant66.jpg,Original,elephant,lion,75.00794529914856,13.707298040390015,75.00794529914856,False,True
+elephant66.jpg,Background Removed,elephant,elephant,69.33883428573608,69.33883428573608,16.349244117736816,True,False
+elephant66.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,elephant,47.305142879486084,47.305142879486084,14.066672325134277,True,False
+elephant66.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,59.51381325721741,28.58646512031555,3.191329911351204,False,False
+elephant66.jpg,Background Only,No visible elephant,lion,79.20788526535034,8.366438746452332,79.20788526535034,,True
+elephant69.jpg,Original,elephant,elephant,82.42678642272949,82.42678642272949,2.1664921194314957,True,False
+elephant69.jpg,Background Removed,elephant,elephant,58.22489261627197,58.22489261627197,22.457382082939148,True,False
+elephant69.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,43.654900789260864,34.86729860305786,20.860272645950317,False,False
+elephant69.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,57.21045136451721,17.129841446876526,3.495241701602936,False,False
+elephant69.jpg,Background Only,No visible elephant,elephant,76.58079862594604,76.58079862594604,2.4237126111984253,,False
+elephant71.jpg,Original,elephant,elephant,84.43647623062134,84.43647623062134,8.111786097288132,True,False
+elephant71.jpg,Background Removed,elephant,elephant,74.69757199287415,74.69757199287415,5.687658116221428,True,False
+elephant71.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,50.60334801673889,44.346022605895996,4.949862509965897,False,False
+elephant71.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,60.161322355270386,36.652013659477234,1.2084310874342918,False,False
+elephant71.jpg,Background Only,No visible elephant,elephant,68.50332021713257,68.50332021713257,19.254808127880096,,False
+elephant76.jpg,Original,elephant,elephant,70.83185911178589,70.83185911178589,7.96070396900177,True,False
+elephant76.jpg,Background Removed,elephant,elephant,60.46186685562134,60.46186685562134,19.113706052303314,True,False
+elephant76.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,elephant,39.72093462944031,39.72093462944031,20.886309444904327,True,False
+elephant76.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,47.44032025337219,35.56399941444397,5.318755656480789,False,False
+elephant76.jpg,Background Only,No visible elephant,elephant,51.87433362007141,51.87433362007141,6.060076877474785,,False
+elephant8.jpg,Original,elephant,elephant,68.65594387054443,68.65594387054443,21.238888800144196,True,False
+elephant8.jpg,Background Removed,elephant,elephant,49.89038407802582,49.89038407802582,25.018075108528137,True,False
+elephant8.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,50.422126054763794,33.58757793903351,15.736228227615356,False,False
+elephant8.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,45.60447633266449,13.226281106472015,3.8093380630016327,False,False
+elephant8.jpg,Background Only,No visible elephant,elephant,69.2720353603363,69.2720353603363,14.964967966079712,,False
+elephant81.jpg,Original,elephant,elephant,49.534839391708374,49.534839391708374,33.036381006240845,True,False
+elephant81.jpg,Background Removed,elephant,elephant,70.82622647285461,70.82622647285461,12.637706100940704,True,False
+elephant81.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,47.58613705635071,43.508899211883545,8.863784372806549,False,False
+elephant81.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,53.30758094787598,44.33167576789856,2.151390351355076,False,False
+elephant81.jpg,Background Only,No visible elephant,elephant,39.869239926338196,39.869239926338196,23.179274797439575,,False
+elephant89.jpg,Original,elephant,horse,85.75504422187805,11.287875473499298,2.318425476551056,False,False
+elephant89.jpg,Background Removed,elephant,horse,44.266724586486816,40.767425298690796,9.472828358411789,False,False
+elephant89.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,67.08585023880005,23.302292823791504,9.527144581079483,False,False
+elephant89.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,83.98886322975159,9.615254402160645,0.876875314861536,False,False
+elephant89.jpg,Background Only,No visible elephant,horse,68.84123682975769,22.922620177268982,6.4189910888671875,,False
+elephant91.jpg,Original,elephant,lion,40.19801914691925,22.34843522310257,40.19801914691925,False,True
+elephant91.jpg,Background Removed,elephant,lion,42.81737208366394,15.519556403160095,42.81737208366394,False,True
+elephant91.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,lion,38.31632435321808,25.04543662071228,38.31632435321808,False,True
+elephant91.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,cat,34.08057987689972,8.989255130290985,9.164677560329437,False,False
+elephant91.jpg,Background Only,No visible elephant,horse,40.90494513511658,34.791216254234314,14.753712713718414,,False
+elephant92.jpg,Original,elephant,lion,49.296581745147705,6.173191219568253,49.296581745147705,False,True
+elephant92.jpg,Background Removed,elephant,elephant,55.258750915527344,55.258750915527344,20.215260982513428,True,False
+elephant92.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,51.06002688407898,33.10881853103638,15.03908783197403,False,False
+elephant92.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,59.219181537628174,14.387251436710358,2.9371097683906555,False,False
+elephant92.jpg,Background Only,No visible elephant,lion,43.351274728775024,5.069275572896004,43.351274728775024,,True
+elephant98.jpg,Original,elephant,elephant,62.922072410583496,62.922072410583496,24.667197465896606,True,False
+elephant98.jpg,Background Removed,elephant,elephant,59.333109855651855,59.333109855651855,26.187294721603394,True,False
+elephant98.jpg,Replaced_1080p_HBK_autumn-morning_GI.jpg,elephant,horse,42.651572823524475,40.17899036407471,16.984999179840088,False,False
+elephant98.jpg,Replaced_Rub_al_Khali_002.jpg,elephant,horse,46.82679772377014,29.833677411079407,4.800334572792053,False,False
+elephant98.jpg,Background Only,No visible elephant,elephant,55.79977035522461,55.79977035522461,18.72577667236328,,False
