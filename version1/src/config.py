@@ -143,42 +143,6 @@ os.makedirs(REPLACEMENT_BACKGROUND_PATH,exist_ok=True)
 os.makedirs(EXPERIMENT_RESULTS_PATH,exist_ok=True)
 os.makedirs(EXPERIMENT_PLOTS_PATH,exist_ok=True)
 
-print("Train exists:", 
-      os.path.isdir(TRAIN_PATH))
-
-print("Validation exists:",
-       os.path.isdir(VALIDATION_PATH))
-
-print("Test exists:", 
-      os.path.isdir(TEST_PATH))
-
-print("Best model exists: ",
-      os.path.isfile(BEST_MODEL_PATH))
-
-print("Elephant validation folder exists:",
-      os.path.isdir(os.path.join(VALIDATION_PATH, TARGET_CLASS)))
-
-print("Experiment folder exists:",
-      os.path.isdir(EXPERIMENT_PATH))
-
-print("Mask folder exists:",
-      os.path.isdir(MASK_PATH))
-
-print("Background folder exists:",
-      os.path.isdir(BACKGROUND_PATH))
-
-print("Visibility folder exists:",
-      os.path.isdir(VISIBILITY_PATH))
-
-print("Replacement background folder exists:",
-      os.path.isdir(REPLACEMENT_BACKGROUND_PATH))
-
-print("Experiment results folder exists:",
-      os.path.isdir(EXPERIMENT_RESULTS_PATH))
-
-print("Experiment plots folder exists:",
-      os.path.isdir(EXPERIMENT_PLOTS_PATH))
-
 # 17. Segmentation settings
 
 DETECTION_THRESHOLD = 0.5
